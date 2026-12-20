@@ -1,0 +1,16 @@
+[component]
+name = "SigmaOS-sosreport"
+tier = 2
+stability = "beta"
+language = "rust"
+description = "System diagnostics and reporting tool for SigmaOS — collects system information, logs, and configuration for troubleshooting"
+upstream = []
+
+[contract]
+provides = ["sosreport", "sigmaos-sosreport"]
+depends_on = []
+
+[maturity]
+status = "Implemented"
+test_evidence = "cargo test"
+next_milestone = "log redaction + remote upload support"
