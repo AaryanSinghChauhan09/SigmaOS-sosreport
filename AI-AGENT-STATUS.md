@@ -8,7 +8,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-sosreport
 - **Description:** System diagnostics and reporting tool for SigmaOS — collects system information, logs, and configuration for troubleshooting
-- **Implementation:** Rust crate — 2 source file(s), ~798 LOC
+- **Implementation:** Rust — 2 source file(s), ~798 LOC + 1 shell script(s), ~9 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 1
 - **Last commit:** docs(contributing): replace stub with fleet-standard guide (2026-12-21)
