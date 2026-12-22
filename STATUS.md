@@ -11,7 +11,7 @@
 
 ## 2. Connections
 
-- **Provides:** `sosreport`, `sigmaos-sosreport`
+- **Provides:** sosreport, sigmaos-sosreport
 - **Depends On:** None declared
 
 ## 3. AI Agent Rules & Competitor Parity
