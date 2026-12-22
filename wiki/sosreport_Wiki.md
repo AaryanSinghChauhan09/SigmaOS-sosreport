@@ -6,7 +6,7 @@ System diagnostics and reporting tool for SigmaOS — collects system informatio
 
 SigmaOS-sosreport is a SigmaOS component. **Language:** rust · **Tier:** 2 · **Stability:** beta
 
-**Provides:** `sosreport` `sigmaos-sosreport`
+**Provides:** `sosreport`, `sigmaos-sosreport`
 
 **Depends on:** (none)
 
