@@ -3,7 +3,7 @@
 - **Description:** System diagnostics and reporting tool for SigmaOS — collects system information, logs, and configuration for troubleshooting
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~798 non-empty LOC
-- **Tests:** none detected
+- **Tests:** inline/unit tests detected
 - **Provides:** `sosreport`, `sigmaos-sosreport`
 
 ## Next milestone
